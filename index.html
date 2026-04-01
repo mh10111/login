@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인 페이지</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-box {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            width: 300px;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background: #3b82f6;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #2563eb;
+        }
+        #result {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>로그인</h2>
+        <input type="text" id="username" placeholder="아이디 입력">
+        <input type="password" id="password" placeholder="비밀번호 입력">
+        <br>
+        <button onclick="login()">로그인</button>
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function login() {
+            const id = document.getElementById("username").value;
+            const pw = document.getElementById("password").value;
+            const result = document.getElementById("result");
+
+            if (id === "mh10111" && pw === "nagwon0501!") {
+                result.textContent = "로그인 성공!";
+                result.style.color = "#22c55e";
+            } else {
+                result.textContent = "로그인 실패!";
+                result.style.color = "#ef4444";
+            }
+        }
+    </script>
+</body>
+</html>
